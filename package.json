@@ -1,0 +1,32 @@
+{
+  "name": "restaurant-availability-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack application tracking restaurant availability on food delivery platforms",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "ubereats-api:dev": "npm run dev --workspace=@tracker/ubereats-api",
+    "ubereats-api:build": "npm run build --workspace=@tracker/ubereats-api",
+    "ubereats-api:start": "npm run start --workspace=@tracker/ubereats-api",
+    "pipeline:seed": "npm run seed --workspace=@tracker/pipeline",
+    "pipeline:orchestrate": "npm run orchestrate --workspace=@tracker/pipeline",
+    "pipeline:work": "npm run work --workspace=@tracker/pipeline",
+    "pipeline:run": "npm run full --workspace=@tracker/pipeline",
+    "pipeline:legacy": "npm run legacy --workspace=@tracker/pipeline",
+    "web:dev": "npm run dev --workspace=@tracker/web"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
